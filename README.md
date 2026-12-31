@@ -37,4 +37,4 @@ npm run dev
 
 4. Access the application**
 
-Open http://localhost:5173 in your browser.
+Open http://localhost:5173 in your browser
