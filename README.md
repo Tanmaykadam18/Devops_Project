@@ -1,10 +1,6 @@
 <div align="center">
-  <h1><img src="https://project-management-gs.vercel.app/favicon.ico" width="20" height="20" alt="project-management Favicon">
+  <h1>
    project-management</h1>
-  <p>
-    An open-source project management platform built with ReactJS and Tailwind CSS.
-  </p>
-  </p>
 </div>
 
 ## 📝 Features <a name="-features"></a>
