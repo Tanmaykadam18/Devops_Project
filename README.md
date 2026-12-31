@@ -1,41 +1,40 @@
-<div align="center">
-  <h1>
-   project-management</h1>
-</div>
+# Project Management Application
 
-## 📝 Features <a name="-features"></a>
+A web-based project management application built using ReactJS.
 
-- **Multiple Workspaces:** Allow multiple workspaces to be created, each with its own set of projects, tasks, and members.
-- **Project Management:** Manage projects, tasks, and team members.
-- **Analytics:** View project analytics, including progress, completion rate, and team size.
-- **Task Management:** Assign tasks to team members, set due dates, and track task status.
-- **User Management:** Invite team members, manage user roles, and view user activity.
+## Features
+- Multiple workspaces
+- Project and task management
+- Team member management
+- Task assignments and due dates
+- Project progress and analytics
+- User roles and activity tracking
 
-## 🛠️ Tech Stack <a name="-tech-stack"></a>
+## Tech Stack
+- ReactJS
+- Tailwind CSS
+- Redux Toolkit
+- Lucide React
+- JavaScript
 
-- **Framework:** ReactJS
-- **Styling:** Tailwind CSS
-- **UI Components:** Lucide React for icons
-- **State Management:** Redux Toolkit
+## Getting Started
 
-## 🚀 Getting Started <a name="-getting-started"></a>
+1. Clone the repository**
+```bash
+git clone https://github.com/Tanmaykadam18/Devops_Project.git
+cd Devops_Project
+```
 
-First, install the dependencies. We recommend using `npm` for this project.
-
+2. Install dependencies**
 ```bash
 npm install
 ```
 
-Then, run the development server:
-
+3. Start the application**
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) with your browser to see the result.
+4. Access the application**
+
+Open http://localhost:5173 in your browser.
